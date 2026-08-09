@@ -1,6 +1,8 @@
 [versions]
 agp = "9.2.1"
-android-compileSdk = "37"
+# 36 a propósito: compileSdk fija el minCompileSdk del AAR, o sea el suelo que se le impone a quien
+# consuma la librería. Con 37 quedaban fuera los proyectos con AGP 8.x, cuyo máximo soportado es 36.
+android-compileSdk = "36"
 android-minSdk = "24"
 kotlin = "2.4.10"
 firebase-bom = "34.16.0"
